@@ -1,0 +1,25 @@
+# --- Backend ---
+/backend/node_modules/
+backend/.env
+backend/*.log
+
+# --- Frontend ---
+/frontend/vite-project/node_modules/
+/frontend/vite-project/dist/
+/frontend/vite-project/.env.local
+/frontend/vite-project/.env.development.local
+/frontend/vite-project/.env.test.local
+/frontend/vite-project/.env.production.local
+/frontend/vite-project/*.log
+
+# --- Misc ---
+.DS_Store
+Thumbs.db
+
+# --- npm / yarn ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Coverage / testing ---
+/coverage/
